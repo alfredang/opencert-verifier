@@ -2,6 +2,8 @@
 
 A web application to verify the authenticity of OpenCerts documents against the Ethereum blockchain.
 
+**Demo:** https://opencert-verifier.vercel.app
+
 ## Features
 
 - **Drag-and-drop upload** - Upload `.opencert` or `.json` certificate files
